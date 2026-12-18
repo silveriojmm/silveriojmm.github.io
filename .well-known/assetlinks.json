@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "io.github.silveriojmm.silversport.fullscreen",
       "sha256_cert_fingerprints": [
-        "C9:6F:09:66:80:A6:8B:FC:00:D3:C3:37:27:CE:59:CF:85:94:7E:BA:64:D6:C4:4D:74:CE:0B:CB:09:B3:0B:0E"
+        "C9:6F:09:66:80:A6:8B:FC:00:D3:C3:37:27:CE:59:CF:85:94:7E:BA:64:D6:C4:4D:74:CE:0B:CB:09:B3:0B:0E",
+        "CF:83:00:F0:B8:24:78:61:F4:A3:3E:E0:EA:67:B7:BA:DC:C6:12:CD:A4:1B:69:71:DE:94:C9:47:35:D9:C1:8B"
       ]
     }
   }
