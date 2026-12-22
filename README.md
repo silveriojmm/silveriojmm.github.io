@@ -25,3 +25,15 @@ Repositorio estático alojado mediante GitHub Pages. Contiene `.nojekyll`, recur
 El APK 0.1.4 presente es histórico. No se documenta como la versión corriente ni se recomienda instalarlo sin comprobar el lanzamiento vigente y su firma. La compilación y las pruebas de la app se mantienen separadas. No publicar claves privadas, credenciales, archivos de firma ni datos de usuarios.
 
 **Autor:** José Manuel Martínez Silverio.
+
+## Inventario técnico auditado
+Corte público main, commit 2a1f4e5, anterior a esta ampliación. Cuatro archivos: no contiene HTML, CSS, JavaScript ni código fuente Android.
+
+| Archivo o grupo | Tipo | Líneas / función |
+|---|---|---|
+| README.md (versión anterior) | Markdown | 27; documentación |
+| .nojekyll | Control de publicación | 1; publicación estática |
+| .well-known/ (archivo de verificación) | JSON | Configuración auxiliar, sin recuento de líneas en esta auditoría |
+| SILVER-SPORT-0.1.4.apk | Binario histórico | No aplica: no es código fuente ni versión vigente acreditada |
+
+HTML 0, CSS 0, JavaScript 0. Dos archivos de texto auditados, 28 líneas; JSON excluido para no replicar detalles de asociación. El APK no se abrió ni ejecutó.
